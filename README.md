@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeOrbit_ExpenseTracker
 
 End-to-end web app: frontend UI, Express API and JSON file storage. Amounts are in Indian rupees.
@@ -32,3 +33,6 @@ expenses.json     data (created on first save)
 | PUT | `/api/expenses/:id` | Update |
 | DELETE | `/api/expenses/:id` | Delete |
 | GET | `/api/summary?month=YYYY-MM` | Total and totals per category |
+=======
+# CODEORBIT_EXPENSETRACKER
+>>>>>>> 48fac6d3ac543a478803a13538a1d7f3ca5bc4f3
